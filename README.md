@@ -60,6 +60,9 @@
 
 ---
 
+## 📖 API Documentation
+[View Full API Docs →](https://documenter.getpostman.com/view/37577526/2sBXiqE8vK)
+
 ## 🏗️ Architecture
 
 ```
