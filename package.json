@@ -1,0 +1,38 @@
+{
+  "name": "finance-backend",
+  "version": "1.0.0",
+  "description": "Finance data processing and access control backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio",
+    "seed": "node seed.js",
+    "test:rbac": "powershell -ExecutionPolicy Bypass -File ./rbac-verify.ps1"
+  },
+  "keywords": [
+    "finance",
+    "express",
+    "postgresql",
+    "jwt",
+    "rbac"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^6.6.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "prisma": "^6.6.0"
+  }
+}
